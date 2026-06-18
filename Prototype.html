@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dullo Portfolio</title>
+
+    <link rel="stylesheet" href="Design.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2 class="logo">Dullo Portfolio</h2>
+
+    <div class="nav-links">
+        <button onclick="showSection('about')">About</button>
+        <button onclick="showSection('skills')">Skills</button>
+        <button onclick="showSection('projects')">Projects</button>
+        <button onclick="showSection('contact')">Contact</button>
+    </div>
+</nav>
+
+<!-- HOME -->
+<header class="home">
+
+    <div class="overlay">
+
+        <img src="Harizon.jpg" class="profile-pic">
+
+        <h1>Harizon Mark S. Dullo</h1>
+
+        <p class="subtitle">
+            Aspiring Web Developer
+        </p>
+
+        <div class="home-buttons">
+            <button onclick="showSection('about')">Explore Portfolio</button>
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="content hidden">
+
+    <div class="card">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hi! I'm <strong>Harizon Mark S. Dullo</strong>,
+            an aspiring Web Developer and Information Technology student.
+            I enjoy creating modern and responsive websites using
+            HTML, CSS, and JavaScript.
+        </p>
+
+        <h2>Objective</h2>
+
+        <p>
+            To obtain a position where I can apply my
+            computer and organizational skills to contribute
+            to company growth and efficiency.
+        </p>
+
+        <h2>Educational Background</h2>
+
+        <p>
+            <strong>College:</strong> Agusan del Sur State College of Agriculture and Technology (ASSCAT)
+        </p>
+
+        <p>
+            <strong>Senior High:</strong> Fili National High School (TVL Track)
+        </p>
+
+        <p>
+            <strong>Elementary:</strong> Hamogaway Elementary School
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="content hidden">
+
+    <div class="card">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML</h3>
+                <p>Creating website structure.</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <p>Designing responsive layouts.</p>
+            </div>
+
+            <div class="skill-box">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Making websites interactive.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="content hidden">
+
+    <div class="card">
+
+        <h2>Projects Gallery</h2>
+
+        <div class="gallery">
+
+            <div class="project-card">
+                <img src="Webdev.png">
+                <h3>Portfolio Website</h3>
+                <p>Personal portfolio design.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="content hidden">
+
+    <div class="card">
+
+        <h2>Contact Me</h2>
+
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <textarea id="Messages" placeholder="Type your message"></textarea>
+
+        <button onclick="showMessage()">Send Message</button>
+
+        <p id="message"></p>
+
+        <div class="socials">
+
+            <a href="https://www.facebook.com/profile.php?id=61580846257575">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="https://www.youtube.com/channel/UCeBo6ccaidHQ-PoMX9Q220w">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Harizon Mark S. Dullo | Portfolio Website</p>
+</footer>
+
+<script src="Function.js"></script>
+
+</body>
+</html>
